@@ -1,8 +1,6 @@
 # Advanced SOLIDWORKS Modeling | Complex Geometries
 
-## Overview
-
-A collection of complex geometries developed in SOLIDWORKS, showcasing advanced parametric solid modeling, surface modeling, geometric precision, and design intent.
+This portfolio explores two distinct CAD modeling approaches through practical geometry studies. Each project includes a rendered visualization, a SOLIDWORKS feature-tree capture, and a summary of the modeling approach.
 
 ## 01 | Complex Organic Geometry
 
