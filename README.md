@@ -53,8 +53,8 @@ A conceptual product model demonstrating complex curved geometry and surface-to-
 
 SOLIDWORKS
 
-## Author
+#### Author
 
-**Kevin Vargas** | Mechanical Engineer | Certified SOLIDWORKS Professional
+**Kevin Vargas** | Mechanical Engineer
 
-[LinkedIn](https://www.linkedin.com/in/kevinvargasg/) | [GitHub](https://github.com/kevinvargasg)
+[LinkedIn](https://www.linkedin.com/in/kevinvargasg/)
